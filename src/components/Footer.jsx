@@ -36,7 +36,7 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Contact</h4>
           <ul>
-            <li><Link to="/">Book Consultation</Link></li>
+            <li><Link to="/book">Book Consultation</Link></li>
             <li><Link to="/">Sizing Guide</Link></li>
             <li><Link to="/">Shipping & Returns</Link></li>
             <li><Link to="/">WhatsApp Us</Link></li>

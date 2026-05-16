@@ -12,7 +12,7 @@ export default function Navbar() {
         <li><Link to="/">Owambe</Link></li>
         <li><Link to="/">Atelier</Link></li>
       </ul>
-      <Link to="/" className="nav-cta">Book Consultation</Link>
+      <Link to="/book" className="nav-cta">Book Consultation</Link>
     </nav>
   );
 }
