@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 export default function Navbar() {
   return (
     <nav>
-      <Link to="/" className="nav-logo" aria-label="Adire Bridal Home">
-        ADIRE<span>BRIDAL</span>
+      <Link to="/" className="nav-logo" aria-label="Style Headquarter Home">
+        STYLE<span>HEADQUARTER</span>
       </Link>
       <ul className="nav-links">
         <li><Link to="/">Collections</Link></li>

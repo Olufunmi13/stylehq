@@ -17,7 +17,7 @@ export default function CtaSection() {
       <div className="cta-right">
         <div className="cta-right-pattern"></div>
         <div className="cta-right-art">
-          <div className="cta-logo-big">ADIRE</div>
+          <div className="cta-logo-big">STYLE HQ</div>
           <svg width="200" height="200" viewBox="0 0 200 200" style={{ marginTop: '-20px', opacity: 0.4 }}>
             <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(212,168,83,0.3)" strokeWidth="0.5"/>
             <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(147,51,234,0.3)" strokeWidth="0.5"/>

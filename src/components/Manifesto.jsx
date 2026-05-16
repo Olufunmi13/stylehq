@@ -20,7 +20,7 @@ export default function Manifesto() {
             "A Nigerian bride doesn't just wear a dress — she wears her lineage, her joy, and her power."
           </blockquote>
           <p className="manifesto-body">
-            ADIRE BRIDAL was born in Lagos from a deep reverence for Nigerian celebration culture. Every Owambe, every traditional wedding, every gele-tying ceremony is a sacred performance — and we design the costumes for queens.
+            STYLE HEADQUARTER was born in Lagos from a deep reverence for Nigerian celebration culture. Every Owambe, every traditional wedding, every gele-tying ceremony is a sacred performance — and we design the costumes for queens.
           </p>
           <p className="manifesto-body">
             Our pieces blend Yoruba, Igbo, and Hausa textile traditions with contemporary silhouettes, producing gowns that are unmistakably African and undeniably global.

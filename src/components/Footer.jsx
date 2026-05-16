@@ -5,7 +5,7 @@ export default function Footer() {
     <footer>
       <div className="footer-top">
         <div>
-          <p className="footer-brand">ADIRE<span>BRIDAL</span></p>
+          <p className="footer-brand">STYLE<span>HEADQUARTER</span></p>
           <p className="footer-tagline">Bespoke Nigerian bridal couture and Owambe fashion. Crafted in Lagos. Worn by queens.</p>
           <div className="footer-social">
             <Link to="/" className="social-btn" aria-label="Instagram">IG</Link>
@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© 2026 ADIRE BRIDAL. All rights reserved. Lagos, Nigeria.</p>
+        <p>© 2026 STYLE HEADQUARTER. All rights reserved. Lagos, Nigeria.</p>
         <div className="footer-badge">Limited drops available</div>
       </div>
     </footer>
